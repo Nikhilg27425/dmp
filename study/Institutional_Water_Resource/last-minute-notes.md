@@ -1,0 +1,39 @@
+- **IUINDRR-NIDM** = India Universities and Institutions Network for DRR, established **2021** by NIDM
+- **iGOT Karmayogi** = Integrated Government Online Training, under Digital India
+- Floods+droughts affected **> 3 billion people** in last 2 decades
+- Weather/climate/water disasters = **US$ 202 million/day average loss, past 50 years**
+- **Water balance numbers**: 505,000 km³ total evaporation | 434,000 km³ from ocean (86%) | 398,000 km³ falls on ocean | 71,000 km³ from land | 107,000 km³ falls on land | **36,000 km³ difference** returns via rivers
+- Wastewater: **380 km³/year now** → **470 km³ by 2030** → **574 km³ by 2050**
+- Water/sanitation are **human rights** (UN)
+- **SDG 6** = water and sanitation for all | **SDG 9** = resilient infrastructure
+- Post-disaster **disease outbreaks** common due to sewage spread, WASH breakdown
+- Natural buffers lost: trees, riverbank vegetation, **wetlands, mangroves**
+- Urbanization → concrete → storm drain overload → flash floods
+- **Critical infrastructure**: energy, transport, water, wastewater, waste, digital communications
+- **6 principles** of resilient infrastructure (participation, natural environment integration, updating insight, information sharing, preparedness, adaptation)
+- **OECD 2019**: $1 maintenance = **$1.5 new investment** effectiveness
+- **Salzburg**: 100+ year-old pipes with very low losses due to maintenance
+- **ePulse®** (acoustic tech): Washington DC, **32 km pipe good condition, $14 million saved**
+- **Vietnam (Ho Chi Minh City, 2005)**: 40%+ water lost to leaks → after 6 years, **15,000+ leaks repaired, 122 million litres/day saved**
+- **Kenya**: polycentric water governance, local user participation in resource allocation
+- **Assiniboine River dike (Winnipeg, Canada, 2011)**: intentional breach < 1 m, rip rap (limestone boulders), water dispersed to La Salle River, protected **850 homes and 500 km²**
+- **WASH** = Water, Sanitation, and Hygiene
+- India's DM Act = **2005**
+- Institutions: NDMA → NEC → SDMA → DDMA (district) | Ministry of Jal Shakti | SWSM
+- **Article 21** linked to right to water
+- **5 S of WASH Preparedness**: **S**tandards, **S**upplies, **S**urge, **S**trategic alliances, **S**urveillance
+- **IMD** = India Meteorological Department | **HFL** = High Flood Level
+- **PHED** = Public Health Engineering Department | **VWSC** = Village Water and Sanitation Committee
+- ~**5000 L inflatable onion tank** for temporary treated water storage
+- **Chloroscopes** = test residual chlorine | **FTK** = Field Test Kit
+- **SDO/JE** levels: mobile water treatment unit at SDO, generator + testing kit at JE
+- Peru ECOSAN: raised latrines, 2 chambers, **8–12 months → compost**, sawdust for odour, **banana tree circles** filter greywater
+- **Sendai Framework 2015** = water management central to DRR
+- **5 water harvesting sources**: in-situ precipitation, nearby stream/spring/aquifer, canal from reservoirs, trans-basin transfer, treated wastewater
+- **11 artificial recharge structures**: percolation tanks, nalah bunds, gully plugs, contour bund, bench terracing, recharge pits/shafts, gravity recharge wells, induced recharge wells, groundwater dam (underground bandhara), borehole blasting/hydro fracturing, combinations
+- **15 L/person/day** survival | **3 L/person/day** drinking-only (Sphere standards)
+- Priority order: **hospitals → shelters → households**
+- Treat: **filter first, then chlorinate**
+- **First-flush diverters** = divert first (dirtiest) rain after dry spell
+- Test for: turbidity, residual chlorine, **H₂S strips**, fluoride/arsenic/nitrate/salinity
+- **RWH** = Rooftop Rainwater Harvesting | best for decentralised emergency supply

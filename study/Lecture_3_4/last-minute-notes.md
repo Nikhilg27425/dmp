@@ -1,0 +1,45 @@
+## Last-Minute Notes
+
+- **Geological disasters (India):** Earthquake, landslide, tsunami, mining. Volcanic eruption = NOT in Indian regions.
+- **Earthquake definition (USGS):** Sudden release of accumulated energy within Earth's crust.
+- **Sequence:** Tectonic movement → Fault rupture → Seismic waves → Ground shaking.
+- **Focus (hypocenter):** Underground rupture point. **Epicenter:** Surface point directly above focus. Strongest shaking usually at epicenter.
+- **Seismic waves = mechanical waves.**
+- **P-waves:** Arrive first, used for early warning (EEW). **S-waves and surface waves:** Arrive later, cause most damage.
+- **Lithosphere** = large rigid tectonic plates. **Asthenosphere** = semi-fluid mantle beneath.
+- **Convection currents** in mantle drive plate movement (few cm/year — rate of fingernail growth).
+- **Indo-Australian Plate** colliding with **Eurasian Plate** for ~50 million years → built Himalayas.
+- **Burma Microplate:** Relevant to NE India seismicity.
+- **BIS Seismic Zones:** Zone II (least) → Zone V (most). New **Zone VI** introduced for entire Himalayan arc (highest risk, strictest codes).
+- **National Centre for Seismology:** 3,907 earthquakes (2020 – June 2026). >500/year each year except 2022. 2023 = highest count. Observatories: 80 (2014) → 168 (Feb 2025).
+- **Assam** = most seismically active Indian region in 2025. **Guwahati and Siliguri** = most active cities.
+- **M6.4 Assam earthquake: 28 April 2021.**
+- **Bhuj earthquake 2001:** Catalyst (with 1999 Odisha cyclone) for **Disaster Management Act, 2005.** Led to **2002 BIS revision** (Kutch reclassified to Zone V). Code existed since 1967 but wasn't applied. Owner-driven reconstruction model — households given funds + technical support. Projected repeat loss: **$100 billion** (Guy Carpenter). Original damage: $3–5.5 billion.
+- **Latur (Killari) earthquake: September 30, 1993, M6.4, Latur and Osmanabad, Maharashtra.**
+- **IS 1893:** India's seismic design code. 5 parts (buildings, tanks, bridges, industrial structures, dams). IBC/ASCE 7 = USA. Eurocode 8 = EU.
+- **Liquefaction:** Saturated soil temporarily behaves like liquid → structures sink/tilt.
+- **Anthropogenic earthquake causes:** Fracking (wastewater injection), filling large reservoirs (weight on faults), large-scale mining collapses.
+- **ITEWS (Indian Tsunami Early Warning System):** Established October 2007 at **INCOIS, Hyderabad.** India = **5th country** globally (after USA, Japan, Chile, Australia). Detection-to-alert = **10 minutes.** Sea-level monitoring stations: 1 in 2004 → **14,000+ today.**
+- **2004 Indian Ocean Tsunami (Dec 26):** ~16,000 deaths (India), 9,000+ foreign tourists. $1.8 billion+ economic loss. 230,000+ homes, 1,089 villages, 35,000 livestock, 22,000 hectares farmland.
+- **29–30 July 2025:** M8.8 Kamchatka earthquake — INCOIS: "No tsunami threat to India."
+- **Tsunami risk:** Determined by SOURCE location and mechanism, not just being coastal.
+- **Andaman–Sumatra–Java subduction zone:** Threatens east coast + Andaman & Nicobar.
+- **Makran Subduction Zone:** Threatens west coast (Gujarat, Maharashtra, Goa, Karnataka, Kerala).
+- **Landslide classification by material:** Rock, Debris (20–80% >2mm), Earth (80%+ <2mm).
+- **Landslide classification by movement:** Falls, Topples, Slides (Rotational/Translational), Flows.
+- **Kedarnath 2013:** 5,700+ deaths. India's worst landslide/flood disaster. Cloudburst + GLOF + steep terrain + high pilgrim footfall.
+- **Wayanad 2024:** 420 deaths, 397 injured, 47 missing, ₹1,200 crore, ~10,000 displaced. Channelized debris flow.
+- **Kerala:** 40% of state on Western Ghats west-facing scarps → debris flows are dominant type.
+- **NW Himalaya = 66.5%** of Indian landslides. **Western Ghats = 14.7%.**
+- **5 of last 6 events** are from Western Ghats (Kerala) or NW Himalaya.
+- **DART buoys:** Deep-ocean Assessment and Reporting of Tsunamis (tsunami detection).
+- **LiDAR:** Light Detection and Ranging.
+- **InSAR:** Interferometric Synthetic Aperture Radar (landslide monitoring).
+- **Extensometer:** measures change in length of an object.
+- **Total Station:** theodolite + EDM → 3D coordinates.
+- **VWP (Vibrating Wire Piezometer):** pore water pressure measurement in soil/rock.
+- **MMI:** Modified Mercalli Intensity (observed shaking). **Mw:** Moment Magnitude. **ML/Richter:** Local Magnitude (seismic-wave amplitude). **PPV:** Peak Particle Velocity (mining blasts, mm/s).
+- **EEW:** Detects earthquake AFTER rupture starts — uses P-wave vs S-wave time difference (seconds to tens of seconds warning).
+- **Mitigation for geological disasters:** Retaining walls, soil nailing, check dams (structural); zonation maps, land-use rules (non-structural); rainfall-threshold alerts, AI sensors, satellite monitoring (tech); NDMA strategy, GSI-state MoUs, awareness (institutional).
+- **GSI:** Geological Survey of India.
+- **INCOIS:** Indian National Centre for Ocean Information Services.

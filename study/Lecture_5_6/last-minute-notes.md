@@ -1,0 +1,45 @@
+- Hydro-meteorological disaster = hazard from interaction of atmospheric/weather processes + water systems.
+- List: floods, cyclones, lightning, thunderstorms, hail storms, avalanches, droughts, cold & heat waves.
+- Flood = unusually large accumulation of water in an area of land.
+- Assam floods 2026: cause cloudburst; deaths 100+; displaced >700,000.
+- Upper Assam flood-prone: narrow low-gradient intermontane valley, Brahmaputra loses carrying capacity, deposits sediment.
+- Flood causes: monsoon wind currents, melting snow, unusual tidal activity/tsunamis, dam breaks.
+- Severity factors: land absorbency (concrete/asphalt worst), flood relief channels (culverted), levees (raised river embankments; can break or shift flooding downstream), coastal excess water.
+- ENSO = Pacific Ocean shift raising odds of drought, flood, heat, fire worldwide.
+- El Niño = warm phase, every 2–7 years, trade winds weaken, central/eastern Pacific warms abnormally, upwelling reduced in Peru.
+- El Niño impacts: India weak monsoon/drought; Peru–South America heavy rain/floods; Australia & SE Asia drought/bushfire; global temp rise, weaker fisheries.
+- La Niña: trade winds stronger; Indian monsoon strengthens → flood/landslide risk (Wayanad/Kerala).
+- El Niño forecastable months in advance → seasonal forecasts → proactive DRR.
+- UNDRR 3 priorities: multi-sectoral coordination; forecasts into coordinated action; protect most vulnerable + empower local action.
+- Two-fold proactive risk management: minimize losses where risk elevated; maximize gains where favorable (groundwater recharge, agriculture, ecosystem recovery, energy).
+- NISAR = NASA-ISRO Synthetic Aperture Radar (L/S-band).
+- Assam flood tech stack: Sentinel-1 SAR, ICEYE, NISAR; Sentinel-2/Landsat; GPM/IMERG rainfall; Google Earth Engine cloud pipeline; AI/ML susceptibility modelling + nowcasting + SAR change detection; Impact-Based Forecasting (IBF); Digital Twins (Majuli, Guwahati, Silchar); DSS under ASDMA.
+- Analytical basis: hazard–exposure–vulnerability–impact framework with Flood Vulnerability Index + Flood Damage Index.
+- Cyclone from Greek "Cyclos" = coil of snake.
+- Tropical cyclone = warm-core low-pressure system over tropical/subtropical water with organized circulation.
+- SST ≥ 80°F (27°C) needed; powered by latent heat release.
+- Coriolis effect: NH rotation anti-clockwise, SH clockwise; equator (doldrums) = least cyclone possibility.
+- WASP-CD: Warm ocean, Atmospheric humidity, Seed disturbance, Pre-existing spin (Coriolis), low wind shear, upper-level Divergence.
+- India coastline 7,500 km; ~5,700 km highly vulnerable.
+- Bay of Bengal more cyclone-prone than Arabian Sea (Odisha, Andhra Pradesh).
+- Cyclone Montha Oct 2025: 90–100 kmph winds; 14 lakh exposed; 9,700 evacuated in AP; 8 deaths.
+- 1999 Odisha super cyclone ≈ 10,000 deaths; deaths under 20 in most cyclones since 2013.
+- Why improved: infrastructure (shelters, radar/satellite tracking), institutions (IMD, NDRF, SDMAs), skills, community coordination.
+- Wind thresholds: ≤38 mph (61 km/h) tropical depression; 39 mph (63 km/h) tropical storm (named); 74 mph (119 km/h) hurricane-equivalent.
+- Regional names: Hurricane (N Atlantic, NE Pacific, S Pacific E of 160°E); Typhoon (NW Pacific W of dateline; super typhoon 150 mph/241 km/h); Severe tropical cyclone (SW Pacific W of 160°E / SE Indian Ocean E of 90°E); Severe cyclonic storm (North Indian Ocean); Tropical cyclone (SW Indian Ocean).
+- "Hurricane" from Spanish "Hurican", storm god of Taino tribes of Caribbean.
+- Cyclone consequences: storm surge miles inland, flooding, deaths, building damage, beach/dune erosion, road/bridge damage, salt water intrusion, torrential rain/flash floods, tornadoes.
+- NCRMP: National Cyclone Risk Mitigation Project, GoI; MHA + states + NIDM.
+- Category I (high vulnerability): AP, Gujarat, Odisha, Tamil Nadu, West Bengal.
+- Category II (lower): Maharashtra, Karnataka, Kerala, Goa, Pondicherry, Lakshadweep, Daman & Diu, A&N Islands.
+- Phase I (Jan 2011–Dec 2018): AP + Odisha. Phase II (Jul 2015–Mar 2023): Goa, Gujarat, Karnataka, Kerala, Maharashtra, West Bengal.
+- NCRMP components: A = EWDS; B = CRMI; C = Technical assistance/capacity building; D = Project management & monitoring.
+- NCRMP works: cyclone shelters, evacuation roads/bridges, saline embankments, underground cabling.
+- India's measures: institutional (NDMA, SDMAs, OSDMA, NDRF, DM Act 2005); structural (shelters, embankments, roads, mangroves); technological (IMD 4-tier warnings, impact-based warnings, SACHET/CAP, EWDS sirens); community (CBDRM, fisherfolk drills, Aapda Mitra).
+- Aapda Mitra = community volunteer training in search & rescue, first aid, emergency communication.
+- MISHTI = Mangrove Initiative for Shoreline Habitats and Tangible Incomes; 540 sq km mangroves over 5 years.
+- Kallen Pokkudan (1937–2015), Kerala mangrove activist, since 1989 ("Mangrove Man").
+- IMD impact-based cyclone warning launched 12 October 2020 (Oct–Dec 2020 season onward).
+- Impact-based warning: district/location resolution; inputs = storm + population, infrastructure, settlements, land use; benefits disaster managers.
+- Web-DCRA = web-based Dynamic Composite Risk Atlas by NDMA with IMD & coastal states.
+- Odisha has 100 tsunami-ready villages under UNESCO-IOC programme.

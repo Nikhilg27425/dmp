@@ -1,0 +1,46 @@
+- Albedo = fraction of sunlight reflected/scattered back.
+- Greenhouse effect: water vapour + CO₂ reabsorb outgoing IR radiation → traps heat.
+- Without greenhouse effect, Earth surface ≈ 256 K; actual ≈ 298 K → ~42 K warming due to GHGs.
+- Main GHGs: water vapour, CO₂, N₂O (nitrous oxide), CH₄ (methane), CFCs, SF₆.
+- Anthropogenic activities increase GHGs → enhanced greenhouse effect → climate change.
+- CO₂ GWP = 1 (baseline); lifetime = effectively permanent (not destroyed, stays in ocean/atm/land system).
+- Methane GWP = 27–29.8; lifetime 11.8 years; sources: oil/gas, coal, livestock, landfills, agriculture.
+- N₂O (nitrous oxide) GWP = 273; lifetime 109 years; sources: agriculture, industry, fossil fuel combustion.
+- SF₆ GWP = 25,200 (highest of all fluorinated gases); lifetime = thousands of years.
+- Fluorinated gases: HFCs, PFCs, SF₆; industrial/commercial origin; substitute for ozone-depleting CFCs; not naturally occurring.
+- Keeling Curve seasonal variation: CO₂ max in April, min in Sept–Oct; driven by "photosynthetic pulse" of NH forests.
+- IEA: fossil fuel demand to peak by 2030; still too high for Paris Agreement 1.5°C goal.
+- Paris Agreement target: limit global average temperature rise to 1.5°C.
+- Prof. Chetan Solanki (IIT Bombay) = "Solar Man of India."
+- Climate change = long-term change in pattern of weather caused by anthropogenic activities.
+- NAPCC = National Action Plan on Climate Change, 2008; Ministry of Environment, Forest and Climate Change.
+- NAPCC goal: adaptation (cope with current impacts) + mitigation co-benefits (clean energy, resource conservation).
+- 8 NAPCC missions: Solar, Energy Efficiency (PAT scheme), Sustainable Habitat, Water, Himalayan Ecosystem, Green India, Sustainable Agriculture, Strategic Knowledge for CC.
+- Water mission: 13+ million hectares under micro-irrigation.
+- Sustainable Agriculture: drought-tolerant rice, heat-resistant wheat in UP and Bihar.
+- Strategic Knowledge mission: 50+ professorships, climate modelling, researcher training.
+- Adaptation def (human systems): "process of adjustment to actual or expected climate and its effects in order to moderate harm or take advantage of beneficial opportunities."
+- Adaptation types: Infrastructural/Institutional (seawalls, embankments), Behavioral/Nature-based (mangroves, green roofs, millet), Structural (cool roofs, water body revival).
+- NAP 2025: integrates climate adaptation into India's core development planning; 9 priority sectors.
+- 9 NAP sectors: Agriculture, Water, Ecosystems & biodiversity, Forestry, Health, Poverty eradication & livelihoods, Traditional knowledge & heritage, Disaster management & infrastructure resilience, Adaptation resourcing.
+- NAP 2025 objectives: (a) reduce vulnerability by building adaptive capacity; (b) integrate CC adaptation into existing policies/planning.
+- Key integration: climate adaptation + disaster risk reduction = same policy problem in India (not separate silos).
+- India extreme weather: 331 of 334 days (stat used to illustrate rising hazard frequency).
+- Ahmedabad Heat Action Plan 2013: coalition formed 2009 after 2010 heatwave; pilot 2013.
+- Features: color-coded heat alert system, hospital staff training, hydration stations, interagency coordination, cool roofs, relocation of neonatal ward.
+- Cool roofs also in Tamil Nadu 2026 (lime paint).
+- Sundarbans: earthen embankments/dykes against seawater intrusion/tidal surges (structural adaptation).
+- Madurai Blue-Green Infrastructure: reviving traditional water bodies (nature-based).
+- Mission Amrit Sarovar: launched 24 April 2022; 75 water bodies per district; part of Azadi ka Amrit Mahotsav.
+- India: 700 Scheduled Tribes (Adivasis); tribal population ~84.33 million.
+- Apatani tribe (Arunachal Pradesh): wet & terrace cultivation, paddy-cum-fish culture, efficient irrigation.
+- Himachal Pradesh: cow dung/urine to protect stored seeds from pests (chemical-free storage).
+- Sikkim pastoralists: stock food/fodder before winter (seasonal resilience).
+- Millet revival: served at Anganwadi centres; women's SHGs + farmer cooperatives building value chains.
+- Stepwells and johads = traditional water conservation systems; described as "most effective and affordable ways to build resilience."
+- Kani tribe (Western Ghats): 700+ medicinal plants, 1995 patent for cancer treatment from Arogyapacha plant; first indigenous community in India with such patent recognition; healers called Plathis.
+- Khasi community (Meghalaya): sacred groves + food systems → ecosystem-based climate resilience. Sacred groves = natural forest patches protected by communities on religious/cultural grounds.
+- Aka tribe (Arunachal Pradesh): indigenous forest conservation knowledge.
+- Mising community (Majuli Island, Assam): indigenous flood knowledge; modern digital twins now built for same location.
+- PM JANMAN: ₹24,000 crore programme; 75 Particularly Vulnerable Tribal Groups (PVTGs); Ministry of Tribal Affairs; formally scales indigenous-knowledge-rooted adaptation.
+- Hybrid approaches: satellite mapping + community surveys; drone + sacred grove protection; subsidies + indigenous seeds.

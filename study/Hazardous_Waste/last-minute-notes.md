@@ -1,0 +1,40 @@
+- **Hazardous waste definition**: physical, chemical, or biological characteristics requiring special handling
+- **Two categories**: Listed waste (by origin/composition) | Characteristic waste (4 properties: ignitability, corrosivity, reactivity, toxicity)
+- **11 key characteristics**: oxidising, explosive, flammable, corrosive, toxic, irritant, ecotoxic, radioactive, carcinogenic, infectious, toxic for reproduction/mutagenic
+- **Acute toxicity** = effects in **24 hours** | **Chronic toxicity** = effects over **months/years**
+- **Reactive waste**: reacts with air/water, unstable, explodes. e.g. gunpowder, nitroglycerine
+- **Ignitable waste**: burns at **< 60°C**. e.g. gasoline, paint thinners, alcohol
+- **Corrosive**: destroys by chemical reaction. e.g. acids, bases
+- **Infectious**: surgery tissue, needles, bandages, microbiological materials
+- **Radioactive**: from nuclear power plants; persists **thousands of years**
+- **Heavy metals**: Lead (Pb), Mercury (Hg), Arsenic (As)
+- **Lead**: in batteries, fuel, pesticides, paints, pipes → stored in bones, damages red blood cells, causes brain disease
+- **Mercury**: cumulative poison, Minamata Bay Japan
+- **PCBs** (Polychlorinated biphenyls): coolants/transformer oil, resistant to fire, non-conducting, **carcinogenic**, damages kidneys/liver, reproductive failure in birds and mammals
+- **Vinyl chloride (PVC)**: deafness, vision problems, circulation disorders, bone deformities, birth defects
+- Groundwater contamination = almost **irreversible**
+- **GHS Symbols** to remember: Skull & Crossbones = acute severe toxic | Health Hazard = carcinogenic/mutagenic | Radioactive = NOT a GHS symbol (it's IAEA/ISO 361) | Biohazard = NOT a GHS symbol (ISO 7010)
+- **400 million tonnes** hazardous waste/year globally = **13 tonnes/second**
+- **< 1%** formally managed in low-income countries
+- Open dumping = **~31%** of global waste disposal
+- **Love Canal**: Hooker Chemical, Niagara Falls, NY | 82 compounds, 11 carcinogens | 800+ families relocated | led to **CERCLA 1980 (Superfund Act)** | also strengthened **RCRA (1976)**
+- **Lois Gibbs** = community activist at Love Canal → founded Center for Health, Environment & Justice
+- **RCRA 1976** = "cradle to grave" hazardous waste management
+- **Mayapuri 2010**: University of Delhi auctioned Cobalt-60 (Gamma Cell 220 irradiator, unused since 1985) as scrap → 8 injured, **1 dead** | 112 fragments recovered | 100 kg scrap + 400 kg soil decontaminated | sent to **Narora Atomic Power Station, UP**
+- Responding agencies: **NDRF** (sealed market) | **AERB** (detection) | **INMAS** (medical/nuclear)
+- **"Orphan sources"** = radioactive materials no longer under regulatory control
+- **Bichhri (Rajasthan)**: H-acid plants, toxic sludge | SC case: **Indian Council for Enviro-Legal Action v. UoI (1996)** → **"polluter pays"** principle
+- **Kodaikanal**: mercury, thermometer factory, closed 2001
+- **Patancheru-Bollaram, Hyderabad**: pharma/chemical cluster, drug residues in water
+- **Kanpur tanneries**: **chromium** → Ganga contamination
+- Hazardous waste management priorities: **Avoid > Recover > Dispose nearby > Land disposal / Incineration**
+- **CPCB** = Central Pollution Control Board (India) — mentioned as source for HW management
+- **E-waste 2022**: 62 million tonnes produced | **22.3%** formally recycled
+- Informal e-waste practices ranked most hazardous: **open burning/heating** (toxic fumes/gases)
+- E-waste most vulnerable: **children and pregnant women**
+- **ILO + WHO** flag child labour in informal recycling
+- **Lead** = common substance released in informal e-waste recycling
+- **Cuyahoga River fire**: June 22, 1969 | *Time Magazine* report August 1969 | Cleveland, Ohio
+- **India land area**: supports 18% world population + 15% livestock on **2.4% of world land area**
+- Net sown area India: ~**140 million hectares**
+- **Minamata disease** = mercury (Hg) contamination in water body, Japan (self-study case)

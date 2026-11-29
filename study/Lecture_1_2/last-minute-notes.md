@@ -1,0 +1,39 @@
+## Last-Minute Notes
+
+- Course: 2 credits, mandatory, non-credit. S/F grading. Minimum 60% for S.
+- Assignment = 40%, End term objective = 60%.
+- **Disaster etymology:** DIS (bad) + ASTRON (star).
+- **Disaster ≠ just the natural event.** It needs: hazard + exposure + vulnerability + inadequate coping capacity.
+- **UNDRR Disaster:** "Serious disruption of a community at any scale due to hazardous events interacting with exposure, vulnerability and capacity."
+- **DM Act 2005, Section 2(d):** Catastrophe/mishap/calamity from natural or man-made causes, beyond coping capacity of affected community.
+- **Types:** Natural (earthquake, flood, cyclone, drought, volcano), Man-made (war, terrorism, industrial accidents), Hybrid (wildfires).
+- **3 drivers of disaster frequency:** (1) Climate change/global warming/deforestation; (2) Poverty/unsafe construction in developing world; (3) Population growth in hazard-prone areas.
+- **Kerala floods 2018:** Slow onset (42% excess rain, 37 dams filled) → Rapid onset (164% above normal August rainfall, 22 dams opened simultaneously, 3–4.5 m inundation, 247 landslides).
+- **Hazard:** Potentially damaging phenomenon (not disaster by itself).
+- **Vulnerability (UNDRR):** Conditions increasing susceptibility to hazard impacts. 4 types: Physical, Social, Economic, Environmental.
+- **Exposure:** Situation of people/assets in hazard-prone area. Measured by number of people/assets.
+- **Capacity:** All strengths, resources, attributes available to manage and reduce disaster risks. The community's "toolbox."
+- **Coping capacity:** Ability to USE those resources to manage the actual disaster.
+- **Recovery capacity:** Ability to restore and rebuild post-disaster.
+- **Capacity assessment:** Diagnostic exercise — identifies strengths and gaps.
+- **Capacity development:** Systematic, long-term building of capacities.
+- **Risk formula:** `Risk = Hazard × Vulnerability × Exposure ÷ Capacity`
+- **India 2025:** Extreme weather on 331 of 334 days, 4,419 deaths, 17.4 million hectares damaged.
+- **Mitigation:** Lessening/minimizing adverse impacts. Reduces severity, doesn't eliminate.
+- **Preparedness:** Knowledge and capacities to anticipate, respond to, recover from disasters. Contingency planning, stockpiling, training, drills.
+- **Prevention:** Avoid existing and new disaster risks entirely. Dams, land-use zoning, seismic engineering, immunization.
+- **Resilience:** Ability to resist, absorb, accommodate, adapt, transform and recover. 4Rs: Robustness, Redundancy, Resourcefulness, Rapidity.
+- **Cyclone Montha Oct 2025:** 14 lakh in path, only 8 killed (vs. 10,000 in 1999 Odisha cyclone) = power of capacity.
+- **1999 Odisha super cyclone:** ~10,000 deaths. Post-1999 + post-Bhuj 2001 → Disaster Management Act 2005.
+- **DM Act 2005:** Created NDMA, NDRF, State Disaster Management Authorities.
+- **Myanmar Earthquake Mar 2025:** Deaths from non-seismic-code buildings, not quake itself.
+- **Cyclone Senyar (SE Asia, Nov 2025):** Deforestation aggravated disaster. Total deaths 1,501–2,272; damage >$19.8 billion.
+- **Wayanad landslide 2024:** 254+ deaths, ~10,000 displaced, ₹1,200 crore damage.
+- **Punjab floods 2025:** 48 deaths, 387,898 displaced, ~2 million affected.
+- **Noto Peninsula earthquake Jan 1, 2024:** M7.5, 550+ deaths, ~$15 billion damage.
+- **IMD:** India Meteorological Department (early warning, cyclone tracking).
+- **NDRF:** National Disaster Response Force.
+- **NDMA:** National Disaster Management Authority (created by DM Act 2005).
+- **ITBP:** Indo-Tibetan Border Police (rapid first response in mountain zones).
+- **SDRF:** State Disaster Response Force.
+- **Bangkok high-rise collapse:** Soft-soil amplification ~1,000 km from epicenter — hazard intensity varies spatially.
